@@ -34,7 +34,7 @@ export function ContactEmail({ name, email, helpType, message }: ContactFormData
           <Hr style={hr} />
           <Text style={text}>{message}</Text>
           <Hr style={hr} />
-          <Text style={footer}>Sent from the contact form at denkoregroup.com</Text>
+          <Text style={footer}>Sent from the contact form at denkore.com</Text>
         </Container>
       </Body>
     </Html>
