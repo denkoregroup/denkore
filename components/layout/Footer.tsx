@@ -47,7 +47,9 @@ export function Footer() {
           <p className="mb-4 text-[11px] tracking-[0.2em] text-white/30 uppercase">
             Contact
           </p>
-          <p className="text-[13px] text-white/45">hello@denkore.com</p>
+          <p className="text-[13px] text-white/45">
+            <a href="mailto:hello@denkore.com">hello@denkore.com</a>
+          </p>
 
           <p className="mt-6 mb-3 text-[11px] tracking-[0.2em] text-white/30 uppercase">
             Social
