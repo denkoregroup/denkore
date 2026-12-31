@@ -9,17 +9,17 @@ export function Hero() {
       <div
         className="animate-fade-up mb-6 text-[11px] tracking-[0.3em] text-violet-light uppercase [animation-delay:0.1s]"
       >
-        Denkore Group LLC — Eastern Shore
+        Tech that&apos;s not confusing
       </div>
 
-      <h1 className="animate-fade-up mb-6 max-w-4xl font-display text-[clamp(36px,7vw,76px)] leading-[1.05] font-light tracking-[-0.02em] [animation-delay:0.3s]">
-        Tech that&apos;s{" "}
-        <span className="text-gradient-accent">not confusing.</span>
+      <h1 className="animate-fade-up mb-6 max-w-4xl font-display text-[clamp(32px,6vw,64px)] leading-[1.1] font-light tracking-[-0.02em] [animation-delay:0.3s]">
+        We learn how your business really runs, then build what{" "}
+        <span className="text-gradient-accent">cuts the busywork.</span>
       </h1>
 
       <p className="animate-fade-up mb-10 max-w-[520px] text-[clamp(15px,2vw,18px)] leading-[1.6] text-white/55 [animation-delay:0.5s]">
-        Enterprise-grade infrastructure, delivered like a conversation — not a
-        contract. We build for the businesses everyone else overlooks.
+        Custom software for day-to-day operations, built for growing
+        owner-run businesses in Delaware and on the Eastern Shore.
       </p>
 
       <div className="animate-fade-up flex flex-wrap items-center justify-center gap-4 [animation-delay:0.7s]">
