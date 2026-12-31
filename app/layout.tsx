@@ -19,7 +19,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Denkore Group — Tech That's Not Confusing",
   description:
-    "Enterprise-grade infrastructure, delivered like a conversation — not a contract. Denkore Group builds web and digital infrastructure for Eastern Shore businesses.",
+    "We learn how your business really runs, then build what cuts the busywork. Custom operations software for Delaware and Eastern Shore businesses.",
 };
 
 export default function RootLayout({

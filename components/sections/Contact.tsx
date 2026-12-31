@@ -11,8 +11,8 @@ export function Contact() {
           Let&apos;s build something <span className="text-gradient-accent">real.</span>
         </h2>
         <p className="text-[15px] leading-[1.6] text-white/55">
-          No jargon. No overcomplication. Just a conversation about what your
-          business actually needs.
+          No jargon. No overcomplication. Just a conversation about where the
+          busywork is in your business.
         </p>
       </div>
 
